@@ -1,0 +1,2 @@
+C:\Users\Olezhka\source\repos\Snake\Snake\obj\Release\net8.0\Snake.csproj.AssemblyReference.cache
+C:\Users\Olezhka\source\repos\Snake\Snake\obj\Release\net8.0\Avalonia\Resources.Inputs.cache
